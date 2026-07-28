@@ -1,2 +1,2 @@
-# Student-performance-indicator
-Student performance indicator
+# Kindle review sentiment analysis
+Kindle review sentiment analysis
